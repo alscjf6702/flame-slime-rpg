@@ -1,0 +1,5 @@
+// 불꽃 슬라임 RPG — 루트 빌드 스크립트
+// AGP 8.5.2 + Gradle 8.7 + JDK 17 (GitHub Actions: gradle/actions/setup-gradle@v4)
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}
